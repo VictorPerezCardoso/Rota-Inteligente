@@ -1,0 +1,11 @@
+# Ambientes virtuais e pacotes
+venv/
+*.zip
+*.rar
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dados temporários e logs
+*.log
