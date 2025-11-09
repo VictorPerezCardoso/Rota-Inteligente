@@ -1,4 +1,4 @@
-# Ambientes virtuais e pacotes
+# Ignorar ambiente virtual e arquivos grandes
 venv/
 *.zip
 *.rar
@@ -7,5 +7,7 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Dados temporários e logs
+# Arquivos temporários e logs
 *.log
+*.tmp
+.DS_Store
